@@ -1,9 +1,0 @@
-rules:
-  - id: qa49723-git-2
-    languages: [python]
-    severity: WARNING
-    message: LIM-49723 REST test rule 2. It matches only a made-up function.
-    metadata:
-      cwe: "CWE-89: Improper Neutralization of Special Elements used in an SQL Command"
-      category: security
-    pattern: qa49723_made_up_call_2(...)
