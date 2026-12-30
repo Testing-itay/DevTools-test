@@ -2,7 +2,7 @@ rules:
   - id: qa49723-git-1
     languages: [python]
     severity: WARNING
-    message: LIM-49723 REST test rule 1, second commit. It matches only a made-up function.
+    message: LIM-49723 REST test rule 1, third commit. It matches only a made-up function.
     metadata:
       cwe: "CWE-89: Improper Neutralization of Special Elements used in an SQL Command"
       category: security
